@@ -1,0 +1,12 @@
+# Build artifacts
+*.o
+*.obj
+*.out
+*.log
+
+# Project binaries
+list/list
+
+# Misc
+.DS_Store
+*.swp
